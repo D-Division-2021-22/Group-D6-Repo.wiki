@@ -1,3 +1,4 @@
+ACTIVITY 1:INTERACTION BETWEEN CLINT AND DESIGNER
 |Si.No|FUNCTION FROM USER PERSPECTIVE|PERSPECTIVE|
 |-----|------------------------------|-----------|
 |01|Coins sorting machine.|Automatic or Semiautomatic|
@@ -11,11 +12,11 @@
 |09|It should work atleast for 6 hours a day.| The machine should be advanced| 
 
 
-FUNCTIONAL TREE
+ACTIVITY 2:FUNCTIONAL TREE
 
 ![Screenshot (6)](https://user-images.githubusercontent.com/105409825/172681838-c627c89d-66be-4ce8-92ca-43bbc266ae91.png)
 
-MORPHOLOGICAL CHART
+ACTIVITY 3:MORPHOLOGICAL CHART
 |Si.No|Subfunction|Means1|Means2|Means3|Means4|
 |-----|-----------|------|------|------|------|
 |1|Identification of coins|Size|Weight|Image|
