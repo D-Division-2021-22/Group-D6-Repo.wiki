@@ -1,8 +1,8 @@
-ACTIVITY 1:INTERACTION BETWEEN CLINT AND DESIGNER
-|Si.No|FUNCTION FROM USER PERSPECTIVE|PERSPECTIVE|
+ACTIVITY 1:INTERACTION BETWEEN CLIENT AND DESIGNER
+|Si.No|FUNCTION FROM USER PERSPECTIVE| DESIGNER PERSPECTIVE|
 |-----|------------------------------|-----------|
-|01|Coins sorting machine.|Automatic or Semiautomatic|
-|02|Machine should count coins of different type.|How many types of coins?|
+|01|Coins sorting machine.|It should be automatic or semiautomatic|
+|02|Machine should count coins of different type.|
 |03|The sorting and counting should be fast.|How many at a time?|
 |04|The display of count should be on the screen.|How and where it has to be displayed.|
 |05|If the machine is semiautomatic|It needs some process to carry work|
