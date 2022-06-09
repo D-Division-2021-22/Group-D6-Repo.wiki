@@ -40,9 +40,9 @@
 |Portability|4|-|+|datum|
 |Use of standard parts |7|++|+|datum|
 |cost|4|+|-|datum|
-|no. of + | 41 | 20 | 0 |
-|no. of - | -4 | 9 | 0|
-| Total score | 37 | 11 | 0 |
+|no. of + | | 41| 20 | 0 |
+|no. of - | | -4 | -9| 0 |
+| Total score | | 37 | 11 | 0 |
 
 
 
