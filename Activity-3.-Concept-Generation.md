@@ -35,11 +35,11 @@
 ## TASK 2: PUGH CHART
 |Design objectives| Weights | Design 1 |Design 2 | Design 3 |
 |-----------------|---------|----------|---------|----------|
-|safety|9|
-|Ease of use |5|
-|Portability|4|
-|Use of standard parts |7|
-|cost|4|
+|safety|9|++|+|datum|
+|Ease of use |5|+|-|datum|
+|Portability|4|-|+|datum|
+|Use of standard parts |7|+|-|datum|
+|cost|4|+|-|datum|
 
 
 
