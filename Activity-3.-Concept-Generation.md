@@ -19,9 +19,9 @@
 |SI.NO| Subfunction | Design 1 | Design 2 | Design 3 |
 |-----|-------------|----------|----------|----------|
 |1|Sending coins| Dc motor| DC motor | Manually |
-|2|Identification of coins | size | size ||
-|3|Sensing of coins | sensor | sensor | |
-|4|Working of model | | arduino| |
+|2|Identification of coins | size | size | size |
+|3|Sensing of coins | sensor | sensor | sensor |
+|4|Working of model | sensor | arduino | automatic |
 |5|Display of counts |LCD | LCD |LCD|
 |6|Collecting of coins | container | box | container|
 ## TASK 1: ASSIGN WEIGHT TO THE OBJECTIVES
