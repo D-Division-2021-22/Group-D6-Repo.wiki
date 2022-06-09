@@ -38,7 +38,7 @@
 |safety|9|++|+|datum|
 |Ease of use |5|+|-|datum|
 |Portability|4|-|+|datum|
-|Use of standard parts |7|+|-|datum|
+|Use of standard parts |7|++|+|datum|
 |cost|4|+|-|datum|
 
 
