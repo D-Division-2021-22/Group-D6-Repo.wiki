@@ -1,4 +1,4 @@
-# Interaction Details
+
 | Subsystem 1| Subsystem 1| Subsystem 2| Subsystem 3|
 |------------|------------|------------|------------|
 | Energy | | | |
