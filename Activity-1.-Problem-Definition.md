@@ -15,11 +15,11 @@ In XYZ Bank there is need of Automatic coin Sorting and coins Counting machines 
 |07|Do you need any display to show how many coins are sorted and counted? | Yes, if it can be done in our budget. | Function |
 |08|What type of material should be the machine made up of? | steel or acrylic sheet. | Objective|
 |09|What should be the color of machine? | Black or transparent sheet. | Objective |
-|10|Do you need any extra space for sorting damaged coins? | Yes. | Objective |
+|10|Do you need any extra space for sorting damaged coins? | no | Objective |
 |11|Should it be user friendly? | Yes. | Objective |
 |12.|Do you need space to store after storing? | Yes. | Objective |
-|13|Do you need any sensor to detect if the coins are stolen? | Yes, if it can be done in our budget. | Functions |
-|14.|How are
+|13|Do you need any sensor to detect if the coins are stolen? | no| Functions |
+|14.|coins are detected by IR sensors|yes|Funtions|
 
 
 ### 1.2 Basic survey and requirements 
@@ -58,6 +58,7 @@ Design a automatic coins sorting and counting for XYZ bank  which can also be us
 |02|The coins which are counted should be displayed on screen. |
 |03|Arduino,sensors and LCD are  used to count,sort coins and display . |
 |04|It should work on electricity. |
+|05|Coins are detected by IR sensors.|
 
 ### Problem definition version 1.3
 Design a automatic coins sorting and counting for XYZ bank account which can also be used in cash counters, hotels and donation boxes. The budget should exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft . It should sort 1rs,5rs and 10rs coins. The machine should be semiautomatic .The coins are sorted and counted by the help of aurdino and IR sensors and these counts are displayed on the LCD screen.The machine should be user friendly and easily portable. The material used to prepare this machine is acrylic sheet , it should work on electricity.
