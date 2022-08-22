@@ -9,7 +9,7 @@ In XYZ Bank there is need of Automatic coin Sorting and coins Counting machines 
 |01|What type of machine do you need? | Semiautomatic. | Objective |
 |02|What should be the budget? | Less than rupees 3500| Constraints |
 |03|What should be the size? | 2ft X 2ft X 2ft | Constraints |
-|04|How many types of coins are to be sorted? | Coins of 1rs,5rs, and 10rs. | Objective |
+|04|How many types of coins are to be sorted? | Coins of 1rs,5rs, and 10rs. | constraint |
 |05|How many coins are to be sorted and counted at same time? | One coin at a time.| Function |
 |06|Machine should portable or fixed? | Portable. | Objective |
 |07|Do you need any display to show how many coins are sorted and counted? | Yes, if it can be done in our budget. | Function |
