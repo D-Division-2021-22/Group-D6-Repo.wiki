@@ -58,7 +58,7 @@ Design a Semiautomatic coins sorting and counting for XYZ bank  which can also b
 |-------|-----------|
 |01|More number of coins to be sorted. |
 |02|The coins which are counted should be displayed on screen. |
-|03|Arduino,sensors and LCD are  used to count,sort coins and display . |
+|03|Arduino, IR sensors and LCD are  used to count,sort coins and display . |
 |04|It should work on electricity. |
 |05|Coins are detected by IR sensors.|
 
