@@ -19,6 +19,7 @@ In XYZ Bank there is need of Automatic coin Sorting and coins Counting machines 
 |11|Should it be user friendly? | Yes. | Objective |
 |12.|Do you need space to store after storing? | Yes. | Objective |
 |13|Do you need any sensor to detect if the coins are stolen? | Yes, if it can be done in our budget. | Functions |
+|14.|How are
 
 
 ### 1.2 Basic survey and requirements 
