@@ -48,6 +48,7 @@ Design a automatic coins sorting and counting for XYZ bank which can also be use
 |02|The machine should be of size 2ft X 2ft X 2ft.|
 |03|coins of 1rs/-5rs/- and 10rs/- are to be sorted. |
 |04|It should work for longer time.|
+|05|Within 60 days it should be ready|
 
 ## Problem definition version 1.2
 Design a automatic coins sorting and counting for XYZ bank  which can also be used in cash counters, hotels and donation boxes. The budget should not exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft. It should sort coins 1rs, 5rs, and 10rs coins.   
