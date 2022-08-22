@@ -51,7 +51,7 @@ Design a automatic coins sorting and counting for XYZ bank which can also be use
 |05|Within 60 days it should be ready|
 
 ## Problem definition version 1.2
-Design a automatic coins sorting and counting for XYZ bank  which can also be used in cash counters, hotels and donation boxes. The budget should not exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft. It should sort coins 1rs, 5rs, and 10rs coins.   
+Design a Semiautomatic coins sorting and counting for XYZ bank  which can also be used in cash counters, hotels and donation boxes. The budget should not exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft. It should sort coins 1rs, 5rs, and 10rs coins.   
 
 ### 1.5 Establish Functions
 |SI. No | Functions |
@@ -63,4 +63,4 @@ Design a automatic coins sorting and counting for XYZ bank  which can also be us
 |05|Coins are detected by IR sensors.|
 
 ### Problem definition version 1.3
-Design a automatic coins sorting and counting for XYZ bank account which can also be used in cash counters, hotels and donation boxes. The budget should exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft . It should sort 1rs,5rs and 10rs coins. The machine should be semiautomatic .The coins are sorted and counted by the help of aurdino and IR sensors and these counts are displayed on the LCD screen.The machine should be user friendly and easily portable. The material used to prepare this machine is acrylic sheet , it should work on electricity.
+Design a Semiautomatic coins sorting and counting for XYZ bank account which can also be used in cash counters, hotels and donation boxes. The budget should exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft . It should sort 1rs,5rs and 10rs coins. The machine should be semiautomatic .The coins are sorted and counted by the help of aurdino and IR sensors and these counts are displayed on the LCD screen.The machine should be user friendly and easily portable. The material used to prepare this machine is acrylic sheet , it should work on electricity.
