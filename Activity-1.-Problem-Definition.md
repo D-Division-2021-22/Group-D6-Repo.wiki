@@ -20,6 +20,7 @@ In XYZ Bank there is need of Automatic coin Sorting and coins Counting machines 
 |12.|Do you need space to store after storing? | Yes. | Objective |
 |13|Do you need any sensor to detect if the coins are stolen? | no| Functions |
 |14.|coins are detected by IR sensors|yes|Funtions|
+|15|Within how many days it should get ready| Within 60 days|objective|
 
 
 ### 1.2 Basic survey and requirements 
