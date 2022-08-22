@@ -6,7 +6,7 @@
 |2|Sense the coins|
 |3|Display the coins and count|
 |4|Electricity or use of battery|
-|5|Sense if coin is stolen|
+
 
 ## CONCEPT SELECTION
 ## Design: 1(Pradeep Bhavikatti)
