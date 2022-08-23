@@ -87,7 +87,7 @@ frictional force=0.4*141.36
 
 ### Torque:
 
-T=0.162*7.5*1.2(1.2 is a factor of safety)
+T=0.162x7.5x1.2(1.2 is a factor of safety)
  =1.99kg-cm
 
 Motor required according to calculation is of 100rpm , but according to our requirement we need motor of 30 rpm. 
