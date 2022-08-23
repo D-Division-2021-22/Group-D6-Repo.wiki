@@ -92,7 +92,8 @@ T=0.162x7.5x1.2(1.2 is a factor of safety)
 
 Motor required according to calculation is of 100rpm , but according to our requirement we need motor of 30 rpm. 
 
-## For actuators:
+## ADAPTER SELECTION
+###  For actuators:
 ->DC motor current is of 300mA
 
 ->Total current is = 300* 1.5
@@ -113,5 +114,5 @@ But we are using DC motor so the adapter needed is is of 12v and 2.5amps.
 
 ->Total current is(3*200+200+200)*1.5=1500mA
 
-->Adapter needed for actuator is 5v and 1.5amps
+->Adapter needed for sensors is 5v and 1.5amps
           
