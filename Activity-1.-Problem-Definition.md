@@ -39,7 +39,7 @@ In XYZ Bank there is need of Automatic coin Sorting and coins Counting machines 
 |03|Machine should be user friendly. |
 
 ## Problem definition version 1.1
-Design a automatic coins sorting and counting for XYZ bank which can also be used in cash counters, hotels and donation boxes.
+Design a semiautomatic coins sorting and counting for XYZ bank which can also be used in cash counters, hotels and donation boxes.
 
 ### 1.4 Identify constraints
 |SI. No | Constraints |
