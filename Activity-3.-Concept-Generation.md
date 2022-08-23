@@ -20,7 +20,7 @@
 |-----|-------------|----------|----------|----------|
 |1|Sending coins| Dc motor| DC motor | rotating shaft with horizontal plates |
 |2|Identification of coins | size | size | size or Image|
-|3|Sensing of coins | sensor | sensor | sensor |
+|3|Sensing of coins |IR sensor |IR sensor |IR sensor |
 |4|Working of model | arduino | arduino | ardunio|
 |5|Display of counts |LCD | LCD |LCD|
 |6|Collecting of coins | container | box | container|
