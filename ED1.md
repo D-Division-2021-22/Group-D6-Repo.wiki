@@ -21,8 +21,7 @@ ACTIVITY 3:MORPHOLOGICAL CHART
 |1|Identification of coins|Size|Weight|Image|
 |Photo||![Coins](https://user-images.githubusercontent.com/105409825/170862157-d1562ebf-67ef-440e-8c09-fd8487ddb641.jpg)|
 |2|Detection of coins|Sensor|Size verification|Image detection|
-|Photo||![image](https://user-images.githubusercontent.com/105409825/170862488-6871aeec-7659-462c-bf5a-6c0c636462a1.png)||![Screenshot (9)](https://user-images.githubusercontent.com/100711528/18
-0014737-3bf29c42-0c86-4872-a135-a4430a0f1a80.png)|
+|Photo||![image](https://user-images.githubusercontent.com/105409825/170862488-6871aeec-7659-462c-bf5a-6c0c636462a1.png)||![Screenshot (9)](https://user-images.githubusercontent.com/100711528/180014737-3bf29c42-0c86-4872-a135-a4430a0f1a80.png)|
 |3|Collecting of coins|Box|Container|cups|
 |Photo||![Screenshot 2](https://user-images.githubusercontent.com/100711528/180009955-d467b08c-19f7-47fa-85c6-b3002f1840f5.png)|
 |4|Sending coins to count|DC motor| Conveyor belt|
