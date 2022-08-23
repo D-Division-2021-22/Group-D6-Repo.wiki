@@ -8,7 +8,7 @@
 |------------|------------|------------|
 | Material Interaction|yes |No |
 | Data Interaction |no | yes|
-| Spatial INteraction | yes| no| 
+| Spatial Interaction | yes| no| 
 
 | Display| sorting of coins| Identification|
 |------------|------------|------------|
