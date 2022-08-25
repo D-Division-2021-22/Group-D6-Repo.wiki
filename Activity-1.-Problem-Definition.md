@@ -13,9 +13,8 @@ In XYZ Bank there is need of Automatic coin Sorting and coins Counting machines 
 |05|How many coins are to be sorted and counted at same time? | One coin at a time.| Function |
 |06|Machine should portable or fixed? | Portable. | Objective |
 |07|Do you need any display to show how many coins are sorted and counted? | Yes, if it can be done in our budget. | Function |
-|08|What type of material should be the machine made up of? | steel or acrylic sheet. | Objective|
-|09|Do you need space to store after storing? | Yes. | Objective |
-|10|Within how many days it should get ready| Within 60 days|constraints|
+|08|What type of material should be the machine made up of? |  acrylic sheet. | Objective|
+|09|Within how many days it should get ready| Within 60 days|constraints|
 
 
 ### 1.2 Basic survey and requirements 
@@ -56,4 +55,4 @@ Design a Semiautomatic coins sorting and counting for XYZ bank  which can also b
 |04|Coins are detected by IR sensors.|
 
 ### Problem definition version 1.3
-Design a Semiautomatic coins sorting and counting for XYZ bank account which can also be used in cash counters, hotels and donation boxes. The budget should exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft . It should sort 1rs,5rs and 10rs coins. The machine should be semiautomatic .The coins are sorted and counted by the help of aurdino and IR sensors and these counts are displayed on the LCD screen.The machine should be user friendly and easily portable. The material used to prepare this machine is acrylic sheet , it should work on electricity.
+Design a Semiautomatic coins sorting and counting for XYZ bank account which can also be used in cash counters, hotels and donation boxes. The budget should exceed rupees 3500, the machine should be of size 2ft X 2ft X 2ft . It should sort 1rs,5rs and 10rs coins. The machine should be semiautomatic .The coins are sorted and counted by the help of aurdino and IR sensors and these counts are displayed on the LCD screen.The machine should be  easily portable. The material used to prepare this machine is acrylic sheet , it should work on electricity.
