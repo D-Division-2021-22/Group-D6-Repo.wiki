@@ -7,8 +7,7 @@ ACTIVITY 1:INTERACTION BETWEEN CLIENT AND DESIGNER
 |04|The display of count should be on the screen.|How and where it has to be displayed.|
 |05|If the machine is semiautomatic|It needs some process to carry work|
 |06|The coins should be sensed.| Sensors should be used.|
-|07|The machine should work on electricity|It should be built in such a way that it should be connected directly in power supply|
-|08|The coins stolen should be detected.| Alarm should be used if it comes within the budget|
+|07|The machine should work on electricity|It should be built in such a way that it should be connected directly in power supply||
 
 
 ACTIVITY 2:FUNCTIONAL TREE
