@@ -1,4 +1,4 @@
-ACTIVITY 1:INTERACTION BETWEEN CLIENT AND DESIGNER
+## ACTIVITY 1:INTERACTION BETWEEN CLIENT AND DESIGNER
 |Si.No|FUNCTION FROM USER PERSPECTIVE| DESIGNER PERSPECTIVE|
 |-----|------------------------------|-----------|
 |01|Coins sorting machine.|It should be automatic or semiautomatic|
@@ -10,11 +10,15 @@ ACTIVITY 1:INTERACTION BETWEEN CLIENT AND DESIGNER
 |07|The machine should work on electricity|It should be built in such a way that it should be connected directly in power supply||
 
 
-ACTIVITY 2:FUNCTIONAL TREE
+## ACTIVITY 2:FUNCTIONAL TREE
 
 ![Screenshot (6)](https://user-images.githubusercontent.com/105409825/172681838-c627c89d-66be-4ce8-92ca-43bbc266ae91.png)
 
-ACTIVITY 3:MORPHOLOGICAL CHART
+### ACTIVITY 2.1 FUNCTION CLUSTER
+![Screenshot (53)](https://user-images.githubusercontent.com/100711528/188369786-5d4238d3-36c9-40d9-9b60-214f08be4e25.png)
+
+
+## ACTIVITY 3:MORPHOLOGICAL CHART
 |Si.No|Subfunction|Means1|Means2|Means3|Means4|
 |-----|-----------|------|------|------|------|
 |1|Identification of coins|Size|Weight|Image|
